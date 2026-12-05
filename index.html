@@ -1,88 +1,261 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Seniru Aluthge | Portfolio</title>
-<link rel="stylesheet" href="style.css">
-<script src="script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="Seniru Aluthge — ICT Undergraduate and Web Development Student Portfolio.">
+    <title>Seniru Aluthge | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-<header>
-  <div class="container navbar">
-    <a class="logo" href="#home">SA.</a>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
+    <a class="skip-link" href="#home">Skip to main content</a>
 
-<main>
-  <section id="home" class="section hero">
-    <div class="container">
-      <p class="intro">Hello, I'm</p>
-      <h1>Seniru Aluthge</h1>
-      <h3>ICT Undergraduate &amp; Web Development Student</h3>
-      <p>I am learning to build clean, responsive websites using HTML, CSS, Bootstrap and Tailwind CSS.</p>
-      <a class="button" href="#projects">View my projects</a>
-    </div>
-  </section>
+    <header class="site-header">
+        <div class="container navbar">
+            <a class="logo" href="#home" aria-label="Seniru Aluthge Home">SA<span>.</span></a>
 
-  <section id="about" class="section about">
-    <div class="container">
-      <h2>About me</h2>
-      <p>
-        I am an ICT undergraduate at iCET interested in web development and technology.
-        Through my coursework, I have been learning HTML, CSS, responsive layouts,
-        Bootstrap and Tailwind CSS.
-      </p>
-    </div>
-  </section>
+            <nav id="primaryNav" class="nav-links" aria-label="Primary navigation">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
 
-  <section id="skills" class="section skills-section">
-    <div class="container">
-      <h2>My skills</h2>
-      <ul class="skills">
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>Responsive Design</li>
-        <li>Bootstrap</li>
-        <li>Tailwind CSS</li>
-        <li>Git &amp; GitHub</li>
-      </ul>
-    </div>
-  </section>
+            <div class="nav-actions">
+                <button type="button" id="themeToggle" class="icon-btn" aria-label="Toggle dark mode" title="Switch theme">
+                    <span id="themeIcon" aria-hidden="true">🌙</span>
+                </button>
+                <button type="button" id="menuToggle" class="icon-btn menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+                    <span aria-hidden="true">☰</span>
+                </button>
+            </div>
+        </div>
+    </header>
 
+    <main>
 
-  <section id="projects" class="section github-section">
-    <div class="container">
-      <h2>My projects</h2>
-      <p class="github-status" aria-live="polite">Loading projects...</p>
-      <div class="cards github-repositories"></div>
-      <a class="github-profile" href="https://github.com/senirualuthge" target="_blank" rel="noopener noreferrer">See more on GitHub →</a>
-    </div>
-  </section>
+        <!-- Hero Section -->
+        <section id="home" class="section hero">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <span class="status-pill">Open to Internships &amp; Collaborations</span>
+                    <p class="intro">Hello, I'm</p>
+                    <h1>Seniru Aluthge</h1>
+                    <p class="hero-role">ICT Undergraduate &amp; Web Development Student</p>
+                    <p class="hero-desc">
+                        I build clean, responsive web applications using HTML5, CSS3, JavaScript,
+                        Bootstrap, and Tailwind CSS — focused on clarity, usability, and solid fundamentals.
+                    </p>
+                    <div class="hero-cta">
+                        <a class="button primary" href="#projects">View My Projects</a>
+                        <a class="button outline" href="#contact">Contact Me</a>
+                    </div>
+                </div>
 
-  <section id="contact" class="section contact-section">
-    <div class="container">
-      <h2>Contact me</h2>
-      <p>If you would like to connect, feel free to contact me.</p>
-      <p>Email: <a href="mailto:seniru2004@example.com">seniru2004@example.com</a></p>
-      <p>GitHub: <a href="https://github.com/senirualuthge" target="_blank" rel="noopener noreferrer">github.com/senirualuthge</a></p>
-    </div>
-  </section>
-</main>
+                <aside class="profile-card reveal" aria-label="Quick profile summary">
+                    <div class="avatar" aria-hidden="true">SA</div>
+                    <h2>Quick Snapshot</h2>
+                    <dl class="snapshot-list">
+                        <div>
+                            <dt>Institute</dt>
+                            <dd>iCET (Institute of Computer Engineering Technology)</dd>
+                        </div>
+                        <div>
+                            <dt>Focus</dt>
+                            <dd>Frontend Web Development &amp; UI</dd>
+                        </div>
+                        <div>
+                            <dt>Core Stack</dt>
+                            <dd>HTML, CSS, JavaScript, APIs</dd>
+                        </div>
+                        <div>
+                            <dt>GitHub</dt>
+                            <dd><a href="https://github.com/senirualuthge" target="_blank" rel="noopener noreferrer">@senirualuthge</a></dd>
+                        </div>
+                    </dl>
+                </aside>
+            </div>
+        </section>
 
-<footer>
-  <div class="container">
-    <p>© 2026 Seniru Aluthge | Built with HTML, CSS and JavaScript</p>
-  </div>
-</footer>
+        <!-- About Section -->
+        <section id="about" class="section alt-bg">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Background</span>
+                    <h2>About Me</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="card reveal">
+                        <h3>Who I Am</h3>
+                        <p>
+                            I am an ICT undergraduate at iCET passionate about turning practical ideas into
+                            fast, easy-to-use web applications. Through my coursework and self-study, I have
+                            built interactive front-end tools ranging from point-of-sale interfaces and
+                            customer trackers to API-powered news and weather apps.
+                        </p>
+                        <p>
+                            I enjoy writing readable code without unnecessary complexity and paying attention
+                            to responsive layouts, accessibility, and clean user experience.
+                        </p>
+                    </div>
+
+                    <div class="card reveal">
+                        <h3>Education &amp; Focus</h3>
+                        <ul class="timeline">
+                            <li>
+                                <strong>ICT Undergraduate — iCET</strong>
+                                <span>Web Development, Programming Fundamentals, Databases &amp; UI Design</span>
+                            </li>
+                            <li>
+                                <strong>Coursework &amp; Mini-Apps</strong>
+                                <span>Building offline-first JavaScript tools and REST API integrations</span>
+                            </li>
+                            <li>
+                                <strong>Version Control</strong>
+                                <span>Managing project history and open repositories with Git &amp; GitHub</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Capabilities</span>
+                    <h2>Skills &amp; Technologies</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="card reveal">
+                        <h3>Frontend Foundations</h3>
+                        <ul class="skill-pills">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>Vanilla JavaScript (ES6+)</li>
+                            <li>Responsive Design</li>
+                        </ul>
+                    </article>
+
+                    <article class="card reveal">
+                        <h3>Frameworks &amp; Styling</h3>
+                        <ul class="skill-pills">
+                            <li>Bootstrap</li>
+                            <li>Tailwind CSS</li>
+                            <li>CSS Grid &amp; Flexbox</li>
+                            <li>Accessible UI</li>
+                        </ul>
+                    </article>
+
+                    <article class="card reveal">
+                        <h3>Workflow &amp; Integration</h3>
+                        <ul class="skill-pills">
+                            <li>Git &amp; GitHub</li>
+                            <li>REST APIs (Fetch)</li>
+                            <li>LocalStorage</li>
+                            <li>DOM Manipulation</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section alt-bg">
+            <div class="container">
+                <div class="projects-top reveal">
+                    <div class="section-head">
+                        <span class="eyebrow">Selected Work</span>
+                        <h2>My Projects</h2>
+                    </div>
+
+                    <div class="filter-group" id="projectFilters" role="group" aria-label="Filter projects by technology">
+                        <button type="button" class="filter-btn active" data-filter="all">All</button>
+                        <button type="button" class="filter-btn" data-filter="JavaScript">JavaScript</button>
+                        <button type="button" class="filter-btn" data-filter="HTML">HTML / CSS</button>
+                        <button type="button" class="filter-btn" data-filter="API">API</button>
+                    </div>
+                </div>
+
+                <p class="github-status" id="githubStatus" aria-live="polite">Loading repositories from GitHub...</p>
+
+                <div class="cards github-repositories" id="projectsGrid"></div>
+
+                <div class="projects-footer">
+                    <a class="button outline" href="https://github.com/senirualuthge" target="_blank" rel="noopener noreferrer">
+                        See All Repositories on GitHub →
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Get In Touch</span>
+                    <h2>Contact Me</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="card reveal">
+                        <h3>Direct Channels</h3>
+                        <p class="muted">
+                            If you would like to discuss a project, internship, or collaboration, feel free
+                            to reach out directly.
+                        </p>
+
+                        <div class="contact-links">
+                            <div class="contact-item">
+                                <span class="contact-label">Email</span>
+                                <div class="contact-value-row">
+                                    <a id="emailText" href="mailto:seniru2004@example.com">seniru2004@example.com</a>
+                                    <button type="button" id="copyEmailBtn" class="chip-btn">Copy</button>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-label">GitHub</span>
+                                <a href="https://github.com/senirualuthge" target="_blank" rel="noopener noreferrer">github.com/senirualuthge</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="card contact-form reveal" id="contactForm" novalidate>
+                        <h3>Send a Quick Message</h3>
+                        <div class="form-row">
+                            <label for="cName">Your Name</label>
+                            <input type="text" id="cName" placeholder="e.g. Kasun Silva" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="cEmail">Email Address</label>
+                            <input type="email" id="cEmail" placeholder="you@example.com" required>
+                        </div>
+                        <div class="form-row">
+                            <label for="cMessage">Message</label>
+                            <textarea id="cMessage" rows="3" placeholder="How can we work together?" required></textarea>
+                        </div>
+                        <p class="form-feedback" id="contactFeedback" role="status" aria-live="polite"></p>
+                        <button type="submit" class="button primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© 2026 Seniru Aluthge • Built with HTML, CSS &amp; JavaScript</p>
+            <a href="#home" id="backToTop" class="back-top">Back to top ↑</a>
+        </div>
+    </footer>
 
 </body>
 </html>
